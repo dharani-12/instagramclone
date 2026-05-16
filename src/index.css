@@ -1,0 +1,57 @@
+/* 🌐 BODY */
+body {
+  background-color: #fafafa;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;
+
+}
+
+
+/* CARD STYLE (Instagram look) */
+.MuiCard-root {
+  border-radius: 12px !important;
+  border: 1px solid #ddd;
+  box-shadow: none !important;
+}
+
+/* BUTTON STYLE */
+.MuiButton-contained {
+  background-color: #0095f6 !important;
+  text-transform: none !important;
+  font-weight: 500;
+}
+
+.MuiButton-contained:hover {
+  background-color: #007ad9 !important;
+}
+
+.MuiButton-outlined {
+  text-transform: none !important;
+  border-color: #ccc !important;
+}
+
+/* TEXTFIELD */
+.MuiTextField-root input {
+  background-color: #fafafa;
+}
+
+
+/* REQUEST CARD */
+.request-card {
+  border-radius: 10px;
+}
+
+/* SCROLLBAR (Instagram style) */
+::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+/*  POST IMAGE */
+.MuiCardMedia-root {
+  object-fit: cover;
+}

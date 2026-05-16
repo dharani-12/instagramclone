@@ -1,0 +1,214 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "iniyan_dev",
+      "name": "Iniyan",
+      "profilePic": "https://i.pravatar.cc/150?img=11",
+      "bio": "Frontend Developer | React ❤️",
+      "followers": 120,
+      "following": 180
+    },
+    {
+      "id": "2",
+      "username": "dharani_codes",
+      "name": "Dharani",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "bio": "Full Stack Developer 🚀",
+      "followers": 240,
+      "following": 150
+    },
+    {
+      "id": "3",
+      "username": "arjun_travel",
+      "name": "Arjun",
+      "profilePic": "https://i.pravatar.cc/150?img=13",
+      "bio": "Travel Blogger 🌍",
+      "followers": 980,
+      "following": 300
+    },
+    {
+      "id": "4",
+      "username": "megha_designs",
+      "name": "Megha",
+      "profilePic": "https://i.pravatar.cc/150?img=14",
+      "bio": "UI/UX Designer 🎨",
+      "followers": 540,
+      "following": 210
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "userId": 1,
+      "image": "https://picsum.photos/id/1011/500/400",
+      "caption": "Morning vibes ☀️",
+      "likes": [
+        2,
+        3
+      ],
+      "createdAt": "2026-04-01T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "image": "https://picsum.photos/id/1015/500/400",
+      "caption": "Late night coding 💻🔥",
+      "likes": [
+        3,
+        4,
+        1
+      ],
+      "createdAt": "2026-04-02T18:30:00Z"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "image": "https://picsum.photos/id/1016/500/400",
+      "caption": "Exploring mountains 🏔️",
+      "likes": [
+        2,
+        4,
+        1
+      ],
+      "createdAt": "2026-04-03T07:15:00Z"
+    },
+    {
+      "id": "4",
+      "userId": 4,
+      "image": "https://picsum.photos/id/1020/500/400",
+      "caption": "Design is intelligence made visible 🎨",
+      "likes": [
+        1,
+        2
+      ],
+      "createdAt": "2026-04-04T12:00:00Z"
+    },
+    {
+      "id": "6216",
+      "userId": 1,
+      "image": "https://picsum.photos/500/348",
+      "caption": "Hai Hello",
+      "likes": [
+        1
+      ],
+      "createdAt": "2026-04-11T16:10:34.993Z"
+    },
+    {
+      "id": "fb46",
+      "userId": 1,
+      "image": "https://picsum.photos/500/18",
+      "caption": "bhsdbsdjbsjbdchjbsdb",
+      "likes": [
+        1
+      ],
+      "createdAt": "2026-04-11T16:11:32.077Z"
+    },
+    {
+      "id": "d105",
+      "userId": 1,
+      "image": "https://picsum.photos/500/267",
+      "caption": "This is today post",
+      "likes": [
+        1
+      ],
+      "createdAt": "2026-04-13T05:36:29.642Z"
+    },
+    {
+      "id": "f3c0",
+      "userId": 1,
+      "image": "https://picsum.photos/500/48",
+      "caption": "Hai, Today;s post",
+      "likes": [],
+      "createdAt": "2026-04-15T05:32:09.267Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": 1,
+      "userId": 2,
+      "text": "Nice shot 😍",
+      "createdAt": "2026-04-01T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "postId": 1,
+      "userId": 3,
+      "text": "Beautiful view!",
+      "createdAt": "2026-04-01T11:00:00Z"
+    },
+    {
+      "id": "3",
+      "postId": 2,
+      "userId": 1,
+      "text": "Keep grinding 💪",
+      "createdAt": "2026-04-02T19:00:00Z"
+    },
+    {
+      "id": "4",
+      "postId": 3,
+      "userId": 4,
+      "text": "Amazing place 😍",
+      "createdAt": "2026-04-03T08:00:00Z"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "userId": 1,
+      "image": "https://picsum.photos/id/1025/300/500",
+      "createdAt": "2026-04-07T08:00:00Z"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "image": "https://picsum.photos/id/1027/300/500",
+      "createdAt": "2026-04-07T09:00:00Z"
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "image": "https://picsum.photos/id/1035/300/500",
+      "createdAt": "2026-04-07T10:00:00Z"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1",
+      "userId": 1,
+      "followerId": 2
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "followerId": 3
+    },
+    {
+      "id": "3",
+      "userId": 2,
+      "followerId": 1
+    },
+    {
+      "id": "4",
+      "userId": 3,
+      "followerId": 4
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "1",
+      "userId": 4
+    },
+    {
+      "id": "2",
+      "userId": 3
+    },
+    {
+      "id": "3",
+      "userId": 2
+    }
+  ],
+  "followRequests": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
